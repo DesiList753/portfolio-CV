@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: 
+Allow: /
+
+# AI / LLMs context
+# See /llms.txt for structured info about this portfolio
